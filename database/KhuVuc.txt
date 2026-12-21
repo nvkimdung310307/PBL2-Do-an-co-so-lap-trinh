@@ -1,0 +1,4 @@
+KV01|Tầng 1
+KV02|Tầng 2
+KV03|Phòng VIP
+KV04|Phòng VIP 2

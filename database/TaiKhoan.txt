@@ -1,0 +1,5 @@
+TK001|admin|pbkdf2-sha256$150000$PyNKvXgj4ivPQNm2zVieLg==$gBBO1BepL7BFpcN/3M57jMZmegflRQojbSn1oo+d408=|Admin|NV001|Hoạt động
+TK002|lan|pbkdf2-sha256$150000$jFc65e9afckCAn0vcViZsg==$Nqhr5wOvKefHLqrDNoRhFVwL8jKUXLuUpJsxS1y52NE=|NhanVien|NV002|Hoạt động
+TK003|minh|pbkdf2-sha256$150000$HJiMI3mc5NiLl4lF0f9d2g==$nqMwF/GIT+9Yz4bkIZOH+GKgLDIeGP3LIMUlE8gxgYE=|NhanVien|NV003|Hoạt động
+TK004|quan|pbkdf2-sha256$150000$093bt6Ub3IP6o3YFxrn2WA==$JYnxS5TzvfOghbiwsMrta/+aINDWJzruUbnJdIY+rVw=|NhanVien|NV004|Hoạt động
+TK005|my|pbkdf2-sha256$150000$/Qikdt3R2Fdchzv109/peg==$ycoG15JiwjWf4XfQtjqGxKT2GUg7iapWRCPIwT0HkHQ=|NhanVien|NV005|Hoạt động
