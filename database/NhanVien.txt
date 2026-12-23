@@ -1,6 +1,0 @@
-NV000|Lê Thị Kiều Loan|Nữ|2003-05-10|0911000000|loan@restaurant.com|Quản lý|15000000.000000|Đang làm
-NV001|Nguyễn Vũ Kim Dung|Nữ|2002-05-10|0911000001|dung@restaurant.com|Quản lý|15000000.000000|Đang làm
-NV002|Trần Thị Lan|Nữ|1998-08-15|0911000002|lan@restaurant.com|Phục Vụ|9000000.000000|Đang làm
-NV003|Lê Văn Minh|Nam|2000-03-20|0911000003|minh@restaurant.com|Phục Vụ|8500000.000000|Đang làm
-NV004|Trần Anh Quân|Nam||0911000004|quan@restaurant|Thu ngân|3000000.000000|Đang làm
-NV005|Võ Thị My|Nữ||0345235525|my@restaurant.com|Phục Vụ|2500000.000000|Đang làm
